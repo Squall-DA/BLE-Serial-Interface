@@ -1,0 +1,5 @@
+- [ ] Verify workspace setup and project files
+- [ ] Scaffold PlatformIO project for ESP32 BLE serial bridge
+- [ ] Implement BLE central scanning, connection, ATT write, and notification handling
+- [ ] Build and verify the project compiles successfully
+- [ ] Provide user with serial command usage and verification steps
